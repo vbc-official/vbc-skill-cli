@@ -1,0 +1,33 @@
+{
+  "name": "vbc-skill-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and catalog search tool for all 1,142+ vbc-official AI Skills.",
+  "type": "module",
+  "bin": {
+    "vbc-skill": "./scripts/vbc-skill.js"
+  },
+  "scripts": {
+    "start": "node ./scripts/vbc-skill.js",
+    "stats": "node ./scripts/vbc-skill.js stats",
+    "catalog:ts": "node ./scripts/vbc_catalog.ts --stats"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vbc-official/vbc-skill-cli.git"
+  },
+  "keywords": [
+    "vbc-official",
+    "ai-skills",
+    "cli",
+    "catalog",
+    "antigravity",
+    "claude-code",
+    "gemini-cli",
+    "codex"
+  ],
+  "author": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
