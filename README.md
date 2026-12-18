@@ -2,32 +2,37 @@
 
 Unified, zero-dependency CLI and offline catalog search tool for all **1,142** `vbc-official` AI Skills (11 Flagship Suites, 116 AI Skill Suites, and 1,015 Standalone Skills).
 
-## Features
+Công cụ dòng lệnh (CLI) không phụ thuộc thư viện ngoài giúp tra cứu danh mục offline (`catalog.json`) và cài đặt nhanh toàn bộ **1.142** AI Skill của `vbc-official` cho Antigravity, Claude Code, Gemini CLI, Codex và Cursor.
 
-- **Offline Catalog (`data/catalog.json`)**: Instant search across slug, name, description, category, and topics without network calls.
-- **Zero External Dependencies**: Runs directly on Node.js (`scripts/vbc-skill.js`), Python 3.12 (`scripts/vbc_skill.py`), native TypeScript (`scripts/vbc_catalog.ts`), POSIX Bash (`scripts/vbc-skill.sh`), or Windows PowerShell (`scripts/Invoke-VbcSkill.ps1`).
-- **One-Command Install**: Clones any `vbc-official/<slug>` skill repository directly into Antigravity (`~/.agents/skills`), Claude Code (`~/.claude/skills`), Gemini CLI (`~/.gemini/skills`), or Codex (`~/.codex/skills`).
+---
 
-## Quick Start
+## Features / Tính năng chính
+
+- **Offline Catalog (`data/catalog.json`) / Danh mục offline:** Instant search across slug, name, description, category, and topics without network calls (Tìm kiếm tức thì theo từ khóa tiếng Anh và tiếng Việt có dấu).
+- **Zero External Dependencies / Không cần cài thư viện ngoài:** Runs directly on Node.js (`scripts/vbc-skill.js`), Python 3.12 (`scripts/vbc_skill.py`), native TypeScript (`scripts/vbc_catalog.ts`), POSIX Bash (`scripts/vbc-skill.sh`), or Windows PowerShell (`scripts/Invoke-VbcSkill.ps1`).
+- **One-Command Install / Cài đặt 1 lệnh:** Clones any `vbc-official/<slug>` skill repository directly into Antigravity (`~/.agents/skills`), Claude Code (`~/.claude/skills`), Gemini CLI (`~/.gemini/skills`), or Codex (`~/.codex/skills`).
+
+## Quick Start / Hướng dẫn nhanh
 
 ```bash
-# Show catalog statistics (1,142 total skills)
+# Show catalog statistics (1,142 total skills) / Thống kê danh mục
 node scripts/vbc-skill.js stats
 
-# Search skills by keyword
+# Search skills by English or Vietnamese keyword / Tìm kiếm skill
 node scripts/vbc-skill.js search "nd30"
+node scripts/vbc-skill.js search "bảo hiểm"
 
-# Inspect a specific skill
+# Inspect a specific skill / Xem chi tiết skill
 node scripts/vbc-skill.js info vn-tmdt-compliance
 
-# List skills by category or limit
+# List skills by category or limit / Liệt kê theo danh mục
 node scripts/vbc-skill.js list --limit 10
 
-# Install a skill into Antigravity or a custom directory
+# Install a skill into Antigravity or a custom directory / Cài đặt skill
 node scripts/vbc-skill.js install vn-tmdt-compliance --target ~/.agents/skills
 ```
 
-You can also run the Python, TypeScript, Bash, or PowerShell entrypoints:
+Additional entrypoints / Các ngôn ngữ thực thi khác:
 
 ```bash
 python scripts/vbc_skill.py stats
@@ -36,13 +41,13 @@ bash scripts/vbc-skill.sh stats
 pwsh -File scripts/Invoke-VbcSkill.ps1 stats
 ```
 
-## Documentation
+## Documentation / Tài liệu chi tiết
 
-- [SKILL.md](./SKILL.md) - Agent skill instructions and command reference
+- [SKILL.md](./SKILL.md) - Bilingual EN/VI agent instructions and command reference
 - [references/catalog-schema.md](./references/catalog-schema.md) - Structure of `data/catalog.json`
 - [references/agent-install-paths.md](./references/agent-install-paths.md) - Supported agent skill directories
 - [templates/install-preset.json](./templates/install-preset.json) - Starter preset for flagship suites
 
-## License
+## License / Giấy phép
 
 MIT License - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).

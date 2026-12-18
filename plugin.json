@@ -8,11 +8,11 @@
   },
   "repository": "https://github.com/vbc-official/vbc-skill-cli",
   "homepage": "https://github.com/vbc-official/vbc-skill-cli",
-  "description": "Zero-dependency CLI and catalog search tool for all 1,142+ vbc-official AI Skills across Node.js, Python, TypeScript, Bash, and PowerShell.",
+  "description": "Zero-dependency CLI & offline catalog for 1,142+ vbc-official AI Skills | Cong cu dong lenh tim kiem va cai dat nhanh 1.142+ AI Skill VBC",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
-    "Search the VBC catalog for nd30 or tax skills",
-    "Show stats across all 1,142 vbc-official AI skills",
-    "Install vn-tmdt-compliance into the Antigravity or Claude skills directory"
+    "Search the VBC catalog for nd30 or tax skills / Tim kiem skill nd30 hoac thue trong danh muc VBC",
+    "Show stats across all 1,142 vbc-official AI skills / Thong ke toan bo 1.142 AI skill",
+    "Install vn-tmdt-compliance into Antigravity or Claude skills / Cai dat skill vao thu muc AI Agent"
   ]
 }

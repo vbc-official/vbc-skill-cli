@@ -1,35 +1,31 @@
 ---
 name: vbc-skill-cli
 description: >-
-  Search, inspect, list, and install any of the 1,142+ vbc-official AI Skills
-  from an offline catalog using zero-dependency CLI runners in Node.js, Python,
-  TypeScript, Bash, and PowerShell. Use when discovering VBC skills by keyword,
-  checking skill repository metadata, viewing catalog stats, or cloning a skill
-  into Antigravity, Claude Code, Gemini CLI, or Codex skills directories.
+  Use when searching, inspecting, or installing any of the 1,142+ vbc-official AI Skill repositories
+  using the zero-dependency offline catalog CLI. | Kích hoạt khi tìm kiếm, tra cứu thông số hoặc
+  cài đặt nhanh 1.142+ kho AI Skill của vbc-official vào Antigravity, Claude Code, Gemini CLI, Codex.
 ---
 
-# VBC Skill CLI (v1.0.0)
+# VBC Skill CLI (`vbc-skill-cli`)
 
-Unified zero-dependency CLI and catalog search tool for all 1,142 `vbc-official` AI Skills.
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
 
-## Commands
+## 1. When to Use / Khi nào kích hoạt
 
-- `search <keyword>`: Search across `slug`, `name`, `description`, `category`, and `topics`.
-- `info <slug>`: Print repository URL, `git clone` command, type, language, category, and description.
-- `install <slug> [--target <dir>]`: Clone `https://github.com/vbc-official/<slug>.git` into the target skills directory (default: `~/.agents/skills`, or alias `antigravity`, `claude`, `gemini`, `codex`).
-- `list [--category <cat>] [--limit <n>]`: List skills filtered by category substring and optional limit.
-- `stats`: Print counts grouped by type (`flagship`, `ai-suite`, `standalone`), language, and top categories, totaling 1,142.
+- Searching for a Vietnamese enterprise, tax, payroll, e-commerce, or universal engineering skill across the `vbc-official` catalog of 1,142+ repositories.
+- Cần tra cứu nhanh thông tin, URL repository, danh mục hoặc câu lệnh `git clone` cho bất kỳ skill nào trong hệ sinh thái VBC.
+- Installing one or more `vbc-official` skills directly into Antigravity (`~/.agents/skills`), Claude Code (`~/.claude/skills`), Gemini CLI (`~/.gemini/skills`), or Codex (`~/.codex/skills`).
 
-## Runners
+## 2. Core Commands / Lệnh cốt lõi
 
-- Node.js: `node scripts/vbc-skill.js <command>`
-- Python 3.12: `python scripts/vbc_skill.py <command>`
-- TypeScript (Node 26+): `node scripts/vbc_catalog.ts --stats` (also supports `--search <kw>`, `--info <slug>`)
-- Bash: `bash scripts/vbc-skill.sh <command>`
-- PowerShell: `pwsh -File scripts/Invoke-VbcSkill.ps1 <command>`
+- `node scripts/vbc-skill.js stats` (or `python scripts/vbc_skill.py stats`) - Summarize total skills (`1,142`), types, and languages.
+- `node scripts/vbc-skill.js search "<keyword>"` - Search across slug, title, bilingual description, category, and topics.
+- `node scripts/vbc-skill.js info <slug>` - Show repository URL, category, description, and install command.
+- `node scripts/vbc-skill.js list [--category <cat>] [--limit <n>]` - Browse skills by category.
+- `node scripts/vbc-skill.js install <slug> [--target <dir>]` - Clone `https://github.com/vbc-official/<slug>.git` locally.
 
-## References
+## 3. References & Data / Tài liệu & Dữ liệu
 
-- [references/catalog-schema.md](./references/catalog-schema.md)
-- [references/agent-install-paths.md](./references/agent-install-paths.md)
-- [templates/install-preset.json](./templates/install-preset.json)
+- Offline catalog: `data/catalog.json` (1,142 indexed skills: 11 Flagship Suites, 116 `ai-*` Suites, 1,015 Standalone Skills).
+- Schema & install paths: `references/catalog-schema.md`, `references/agent-install-paths.md`.
+- Preset bundle: `templates/install-preset.json`.
