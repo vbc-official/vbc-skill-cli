@@ -1,6 +1,6 @@
 {
   "name": "vbc-skill-cli",
-  "displayName": "VBC Skill CLI & Catalog (1,156+ AI Skills)",
+  "displayName": "VBC Skill CLI & Catalog (1,166+ AI Skills)",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,11 +8,11 @@
   },
   "repository": "https://github.com/vbc-official/vbc-skill-cli",
   "homepage": "https://github.com/vbc-official/vbc-skill-cli",
-  "description": "Zero-dependency CLI & offline catalog for 1,156+ vbc-official AI Skills | Cong cu dong lenh tim kiem va cai dat nhanh 1.156+ AI Skill VBC",
+  "description": "Zero-dependency CLI & offline catalog for 1,166+ vbc-official AI Skills | Cong cu dong lenh tim kiem va cai dat nhanh 1.166+ AI Skill VBC",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Search the VBC catalog for nd30 or tax skills / Tim kiem skill nd30 hoac thue trong danh muc VBC",
-    "Show stats across all 1,156 vbc-official AI skills / Thong ke toan bo 1.156 AI skill",
+    "Show stats across all 1,166 vbc-official AI skills / Thong ke toan bo 1.166 AI skill",
     "Install vn-tmdt-compliance into Antigravity or Claude skills / Cai dat skill vao thu muc AI Agent"
   ]
 }
