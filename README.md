@@ -1,8 +1,8 @@
 # VBC Skill CLI (`vbc-skill-cli`)
 
-Unified, zero-dependency CLI and offline catalog search tool for all **1,166** `vbc-official` AI Skills (35 Flagship Suites, 116 AI Skill Suites, and 1,015 Standalone Skills).
+Unified, zero-dependency CLI and offline catalog search tool for all **1,167** `vbc-official` AI Skills (36 Flagship Suites, 116 AI Skill Suites, and 1,015 Standalone Skills).
 
-Công cụ dòng lệnh (CLI) không phụ thuộc thư viện ngoài giúp tra cứu danh mục offline (`catalog.json`) và cài đặt nhanh toàn bộ **1.166** AI Skill của `vbc-official` cho Antigravity, Claude Code, Gemini CLI, Codex và Cursor.
+Công cụ dòng lệnh (CLI) không phụ thuộc thư viện ngoài giúp tra cứu danh mục offline (`catalog.json`) và cài đặt nhanh toàn bộ **1.167** AI Skill của `vbc-official` cho Antigravity, Claude Code, Gemini CLI, Codex và Cursor.
 
 ---
 
@@ -15,7 +15,7 @@ Công cụ dòng lệnh (CLI) không phụ thuộc thư viện ngoài giúp tra 
 ## Quick Start / Hướng dẫn nhanh
 
 ```bash
-# Show catalog statistics (1,166 total skills) / Thống kê danh mục
+# Show catalog statistics (1,167 total skills) / Thống kê danh mục
 node scripts/vbc-skill.js stats
 
 # Search skills by English or Vietnamese keyword / Tìm kiếm skill
