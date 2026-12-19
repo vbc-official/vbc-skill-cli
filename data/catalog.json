@@ -20310,22 +20310,22 @@
       "repo": "https://github.com/vbc-official/monorepo-affected-ci-optimizer"
     },
     {
-      "name": "seo-geo-pagespeed-100",
+      "slug": "seo-geo-pagespeed-100",
+      "name": "VBC Panel - Free Zero-Trust AI VPS Control Panel (Web UI, Terminal, Docker, WAF)",
       "type": "flagship",
       "lang": "bilingual",
       "category": "Flagship Suite - SEO, GEO & PageSpeed 100",
       "description": "6/6 SEO & GEO auditor + auto-optimizer for Google PageSpeed 100/100 (CWV, A11y, Schema, llms.txt) | Kiểm tra & tự động tối ưu SEO, GEO chuẩn 6/6 đạt Google PageSpeed 100/100 Full",
       "topics": [
-        "seo",
-        "geo",
-        "pagespeed-100",
-        "core-web-vitals",
-        "lighthouse",
-        "llms-txt",
-        "ai-skill"
+        "vbc-panel",
+        "vps-panel",
+        "control-panel",
+        "aapanel-alternative",
+        "vps-security",
+        "web-terminal",
+        "ai-sysadmin"
       ],
-      "repo": "vbc-official/seo-geo-pagespeed-100",
-      "url": "https://github.com/vbc-official/seo-geo-pagespeed-100"
+      "repo": "https://github.com/vbc-official/vbc-panel"
     }
   ]
 }
